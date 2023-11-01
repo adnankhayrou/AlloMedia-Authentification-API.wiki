@@ -1,0 +1,2 @@
+### Overview
+AlloMedia an application for the mar7aba restaurant with a home delivery service. designed for Customers to be able to place orders directly from the application. The platform is built on top of Express.js for the backend, React.js for frontend and Mongodb for data base. 
